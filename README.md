@@ -1,6 +1,6 @@
 # Clean Architecture
 
-Se organiza en capas concéntricas donde las dependencias siempre apuntan hacia el dominio.
+Se organiza en capas concéntricas donde las dependencias siempre apuntan hacia el dominio. La idea principal es **proteger la lógica de negocio del cambio**.
 
 Capas principales:
 
@@ -84,3 +84,4 @@ Contiene:
 - Repositorios
 - Clients HTTP
 - DB, Kafka, Redis, etc
+
